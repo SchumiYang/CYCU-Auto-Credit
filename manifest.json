@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "CYCU-MySelf 自由學分檢查助手",
+  "version": "1.0",
+  "description": "幫助檢查修課紀錄歸類至自由選修",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "content_scripts": [
+    {
+      "matches": ["https://myself.cycu.edu.tw/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
